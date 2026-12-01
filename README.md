@@ -1,6 +1,6 @@
 <div align="center">
 
-![Animated technology banner for Ahmed Elkhateeb](https://raw.githubusercontent.com/a7mdel5taeeb-eng/ENG-AHMED.ELKHATEEB-Portfolio/main/docs/tech-banner.gif)
+![Animated technology banner for Ahmed Elkhateeb](assets/profile-banner.gif)
 
 # Hi, I'm Ahmed Elkhateeb 👋
 ### أحمد عبد المنعم يوسف الخطيب
