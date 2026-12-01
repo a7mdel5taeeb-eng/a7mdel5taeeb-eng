@@ -194,6 +194,23 @@ flowchart TB
 
 *Illustrated animation; the squares do not represent actual GitHub contributions.*
 
+## 🪪 Contact card
+
+```text
+ahmed@portfolio:~$ whoami
+
+  AHMED ELKHATEEB
+  Technology · Software · Education
+  Al-Kharj, Saudi Arabia
+
+  WEB       ahmedelkhateeb-tech.vercel.app
+  EMAIL     a7mdel5taeeb@gmail.com
+  PHONE     +966 56 422 7074
+  GITHUB    github.com/a7mdel5taeeb-eng
+
+  Software  /  Web  /  ICT Education  /  IT Systems
+```
+
 ## 🤝 Collaboration & contact
 
 I am interested in opportunities involving **web solutions, practical software systems, ICT education, AI for learning, IT support, networking and digital transformation**.
