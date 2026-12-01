@@ -1,9 +1,11 @@
 <div align="center">
 
-![Ahmed Elkhateeb — Technology, Software & Education](assets/ahmed-profile-banner.svg)
+![Animated technology banner for Ahmed Elkhateeb](https://raw.githubusercontent.com/a7mdel5taeeb-eng/ENG-AHMED.ELKHATEEB-Portfolio/main/docs/tech-banner.gif)
 
 # Hi, I'm Ahmed Elkhateeb 👋
 ### أحمد عبد المنعم يوسف الخطيب
+
+[![Typing introduction: Ahmed Elkhateeb — technology, software and education](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Ahmed+Elkhateeb;Technology+%7C+Software+%7C+Education;Web+Solutions+%7C+ICT+%7C+IT+Systems;Turning+ideas+into+real+solutions)](https://ahmedelkhateeb-tech.vercel.app/)
 
 **Software & Web Development • IT Systems & Technical Support • ICT Education • AI for Learning**
 
@@ -181,6 +183,16 @@ flowchart TB
 </div>
 
 *Dynamic cards are provided by a third-party service and can occasionally be unavailable. GitHub's own contribution graph remains the authoritative activity view. Private repository statistics may not be reflected.*
+
+## 🐍 Keep building
+
+<div align="center">
+
+![A snake moving through an illustrated green contribution-style grid](https://raw.githubusercontent.com/a7mdel5taeeb-eng/ENG-AHMED.ELKHATEEB-Portfolio/main/docs/contribution-snake.gif)
+
+</div>
+
+*Illustrated animation; the squares do not represent actual GitHub contributions.*
 
 ## 🤝 Collaboration & contact
 
